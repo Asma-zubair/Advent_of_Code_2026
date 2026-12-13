@@ -13,9 +13,9 @@ Advent of Code is an annual programming event featuring daily algorithmic puzzle
 | Metric | Progress |
 |---|---:|
 | Year | 2026 |
-| Days Completed | 12 / 25 |
-| Stars Earned | ⭐ 24 / 50 |
-| Completion Rate | 48% |
+| Days Completed | 12 / 12 |
+| Stars Earned | ⭐ 24 / 24 |
+| Completion Rate | 100% |
 
 ## 💻 Solutions
 
@@ -45,7 +45,7 @@ This repository contains my solutions to the daily Advent of Code challenges.
 
 ## 🎯 Goals
 
-- Complete all 25 days of Advent of Code 2026.
+- Complete all 12 days of Advent of Code 2026.
 - Strengthen algorithmic problem-solving skills.
 - Explore different algorithms and data structures.
 - Write clean, efficient, and readable solutions.
@@ -53,7 +53,6 @@ This repository contains my solutions to the daily Advent of Code challenges.
 ## 🔗 Useful Links
 
 - [Advent of Code 2026](https://adventofcode.com/2026)
-- [My Advent of Code Profile](https://adventofcode.com/2026/leaderboard/private)
 
 ---
 
